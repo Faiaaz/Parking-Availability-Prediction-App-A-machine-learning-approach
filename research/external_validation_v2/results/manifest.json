@@ -1,0 +1,62 @@
+{
+  "protocol_commit": "b260201",
+  "phase4_commit": "030a8f0",
+  "python": "3.13.4",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.8.0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": 3,
+  "horizons": [
+    60,
+    30,
+    120
+  ],
+  "alpha": 0.1,
+  "implementation_sha256": {
+    "external_validation_v2/evaluate.py": "653a4bb6df56195e182a6cb676c866328977c1ab73e05dd0f438516305a0ee58",
+    "external_validation_v2/panel.py": "7bb72e6787bc7cb048d1b00d84d57ddacfe618ad03e751e072ef2c8ab0f119e0",
+    "external_validation/frozen/experiment.py": "a42b6b37590ddc95f43c5ea8b5ddc6e521955a0657a07152453a6f6e47d09ed6",
+    "external_validation/frozen/experiment_anchored.py": "9570705f2fe0bbf103f07d6fa490305095a636d4346e3b4a009a27df0a120951",
+    "external_validation_v2/PROTOCOL.md": "07b38c3865d9604d28c202d5cb52e01bdc1a405456731bf599f4cf50a7a9155a"
+  },
+  "inputs": {
+    "sfpark": {
+      "source": "https://dataverse.harvard.edu/api/access/datafile/3128639",
+      "timezone": "America/Los_Angeles (assumed local)",
+      "audit": {
+        "raw": 5080320,
+        "invalid": 494235,
+        "duplicates": 0,
+        "conflict_rows": 0,
+        "retained": 4586085
+      },
+      "raw_file": "sf_verified.tab",
+      "raw_sha256": "a2c223e42b7fd133c48aa1ebe7ced292b0c71efc3980d707888213b701774460",
+      "normalized_sha256": "824e51672637d84b8006f68ccc672ffe240e4b83167e1ab8d1e64a173458bf46"
+    },
+    "melbourne": {
+      "source": "https://opendatasoft-s3.s3.amazonaws.com/downloads/archive/7pgd-bdf2.zip",
+      "timezone": "Australia/Melbourne",
+      "mapping_sha256": "fbd756fcbc350ea79e8c14dc75706e20da1c993c9ad39da67d10bf7f6f5c2801",
+      "audit": {
+        "raw_events": 3522881,
+        "invalid_events": 5240,
+        "mapped_sites": 335,
+        "mapped_bays": 4973,
+        "possible_grid_rows": 675360,
+        "retained": 198841,
+        "full_rows": 42672743,
+        "ambiguous_bays": 40,
+        "excluded_identified_blocks": 0
+      },
+      "raw_file": "melbourne_full.zip",
+      "raw_sha256": "f8e6bef57dd6228d426ff368c8f632b0f6a4cdbf9dc698e9a94a74450fa43387",
+      "normalized_sha256": "5d8fbf156cc75369683e79177e48aaababd91b1bc698ff821afcf8db1576c6ee"
+    }
+  }
+}

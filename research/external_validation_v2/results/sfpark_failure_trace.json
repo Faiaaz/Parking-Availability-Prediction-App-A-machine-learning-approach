@@ -1,0 +1,19 @@
+{
+  "site": "501012",
+  "time": "2013-07-20 16:58:00",
+  "condition": "noise10",
+  "fold": 2,
+  "seed": 43,
+  "state": 0.913636796385227,
+  "residual_q05": 0.08680990596197788,
+  "residual_q95": 0.12886621809757662,
+  "quantiles_crossed": false,
+  "calibration_crossings": 0,
+  "calibration_rows": 41408,
+  "adjustment": 0.0,
+  "raw_lower": 1.0004467023472048,
+  "raw_upper": 1.0425030144828036,
+  "legacy_lower": 1.0004467023472048,
+  "legacy_upper": 1.0,
+  "legacy_width": -0.00044670234720478597
+}

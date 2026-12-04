@@ -1,0 +1,81 @@
+tests
+test_capacity_and_simulation_separation (test_multidata.AdapterTests.test_capacity_and_simulation_separation) ... ok
+test_partition_label_boundary (test_multidata.AdapterTests.test_partition_label_boundary) ... ok
+test_unknown_gap_and_conflict (test_multidata.AdapterTests.test_unknown_gap_and_conflict) ... ok
+test_calibration_and_score (test_reliability.ReliabilityTests.test_calibration_and_score) ... ok
+test_invalid_missing_and_age (test_reliability.ReliabilityTests.test_invalid_missing_and_age) ... ok
+test_partition_purge (test_reliability.ReliabilityTests.test_partition_purge) ... ok
+test_seed_and_causality (test_reliability.ReliabilityTests.test_seed_and_causality) ... ok
+test_duplicate_policy_and_invalid_values (test_research.ProtocolTests.test_duplicate_policy_and_invalid_values) ... ok
+test_elapsed_horizon_and_future_history (test_research.ProtocolTests.test_elapsed_horizon_and_future_history) ... ok
+test_no_match_across_long_gap (test_research.ProtocolTests.test_no_match_across_long_gap) ... ok
+test_paired_bootstrap_preserves_index_alignment (test_research.ProtocolTests.test_paired_bootstrap_preserves_index_alignment) ... ok
+test_purge_and_group_boundaries (test_research.ProtocolTests.test_purge_and_group_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.321s
+
+OK
+research/uncertainty_calibration
+test_duplicate (test_analyze_sites.SiteAnalysisTests.test_duplicate) ... ok
+test_missing_cell (test_analyze_sites.SiteAnalysisTests.test_missing_cell) ... ok
+test_paired_difference (test_analyze_sites.SiteAnalysisTests.test_paired_difference) ... ok
+test_finite_sample_quantile (test_experiment.Tests.test_finite_sample_quantile) ... ok
+test_invalid_duplicate (test_experiment.Tests.test_invalid_duplicate) ... ok
+test_irregular_target (test_experiment.Tests.test_irregular_target) ... ok
+test_reference_pairing_and_causality (test_experiment.Tests.test_reference_pairing_and_causality) ... ok
+test_shift_decomposition (test_experiment.Tests.test_shift_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.092s
+
+OK
+research/uncertainty_calibration/birmingham
+test_duplicate (test_analyze_sites.SiteAnalysisTests.test_duplicate) ... ok
+test_missing_cell (test_analyze_sites.SiteAnalysisTests.test_missing_cell) ... ok
+test_paired_difference (test_analyze_sites.SiteAnalysisTests.test_paired_difference) ... ok
+test_finite_sample_quantile (test_experiment.Tests.test_finite_sample_quantile) ... ok
+test_invalid_duplicate (test_experiment.Tests.test_invalid_duplicate) ... ok
+test_irregular_target (test_experiment.Tests.test_irregular_target) ... ok
+test_reference_pairing_and_causality (test_experiment.Tests.test_reference_pairing_and_causality) ... ok
+test_shift_decomposition (test_experiment.Tests.test_shift_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.094s
+
+OK
+research/external_validation/frozen
+test_duplicate (test_analyze_sites.SiteAnalysisTests.test_duplicate) ... ok
+test_missing_cell (test_analyze_sites.SiteAnalysisTests.test_missing_cell) ... ok
+test_paired_difference (test_analyze_sites.SiteAnalysisTests.test_paired_difference) ... ok
+test_finite_sample_quantile (test_experiment.Tests.test_finite_sample_quantile) ... ok
+test_invalid_duplicate (test_experiment.Tests.test_invalid_duplicate) ... ok
+test_irregular_target (test_experiment.Tests.test_irregular_target) ... ok
+test_reference_pairing_and_causality (test_experiment.Tests.test_reference_pairing_and_causality) ... ok
+test_shift_decomposition (test_experiment.Tests.test_shift_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.088s
+
+OK
+research/external_validation
+test_availability (test_phase4.TestPhase4.test_availability) ... ok
+test_events_missing_and_overlap (test_phase4.TestPhase4.test_events_missing_and_overlap) ... ok
+test_frozen (test_phase4.TestPhase4.test_frozen) ... ok
+test_invalid_interval (test_phase4.TestPhase4.test_invalid_interval) ... ok
+test_pair_mismatch (test_phase4.TestPhase4.test_pair_mismatch) ... ok
+test_panel_time_grid (test_phase4.TestPhase4.test_panel_time_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.070s
+
+OK
+research/external_validation_v2
+test_actual_noise_failure (test_v2.IntegrityTests.test_actual_noise_failure) ... ok
+test_future_rows_do_not_change_eligibility (test_v2.IntegrityTests.test_future_rows_do_not_change_eligibility) ... ok
+test_order_projection_expansion (test_v2.IntegrityTests.test_order_projection_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK
