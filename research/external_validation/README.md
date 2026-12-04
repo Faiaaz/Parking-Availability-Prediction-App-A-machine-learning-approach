@@ -2,6 +2,8 @@
 
 The [evaluation protocol](PROTOCOL.md) fixes the 60-minute horizon, three seeds, three held-out-site folds and eight observation conditions. The level and local-state anchored models are fitted separately in each city. Birmingham motivated the comparison. Its [paired condition summaries](birmingham_diagnostics/paired_summary.csv) are exploratory.
 
+[External results and failure diagnostics](RESULTS.md) document both city runs.
+
 ## Reproduction
 
 Use Python 3.13 with pandas 2.2.3, scikit-learn 1.8.0 and NumPy 2.3.5. The archived model scripts expect pandas timestamps with nanosecond precision. Run the following from this directory in the configured environment.

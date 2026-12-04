@@ -1,0 +1,2 @@
+seed,fold,method,domain,condition,site,time,target_time,lower,upper,width
+43,2,cqr,unseen,noise10,501012,2013-07-20 16:58:00,2013-07-20 17:58:00,1.0004467023472048,1.0,-0.00044670234720478597
