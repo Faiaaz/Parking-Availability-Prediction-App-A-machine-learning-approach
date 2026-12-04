@@ -1,0 +1,10 @@
+test_finite_sample_quantile (test_experiment.Tests.test_finite_sample_quantile) ... ok
+test_invalid_duplicate (test_experiment.Tests.test_invalid_duplicate) ... ok
+test_irregular_target (test_experiment.Tests.test_irregular_target) ... ok
+test_reference_pairing_and_causality (test_experiment.Tests.test_reference_pairing_and_causality) ... ok
+test_shift_decomposition (test_experiment.Tests.test_shift_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.033s
+
+OK
