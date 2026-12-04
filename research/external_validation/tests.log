@@ -1,0 +1,24 @@
+test_availability (test_phase4.TestPhase4.test_availability) ... ok
+test_events_missing_and_overlap (test_phase4.TestPhase4.test_events_missing_and_overlap) ... ok
+test_frozen (test_phase4.TestPhase4.test_frozen) ... ok
+test_invalid_interval (test_phase4.TestPhase4.test_invalid_interval) ... ok
+test_pair_mismatch (test_phase4.TestPhase4.test_pair_mismatch) ... ok
+test_panel_time_grid (test_phase4.TestPhase4.test_panel_time_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.040s
+
+OK
+test_duplicate (test_analyze_sites.SiteAnalysisTests.test_duplicate) ... ok
+test_missing_cell (test_analyze_sites.SiteAnalysisTests.test_missing_cell) ... ok
+test_paired_difference (test_analyze_sites.SiteAnalysisTests.test_paired_difference) ... ok
+test_finite_sample_quantile (test_experiment.Tests.test_finite_sample_quantile) ... ok
+test_invalid_duplicate (test_experiment.Tests.test_invalid_duplicate) ... ok
+test_irregular_target (test_experiment.Tests.test_irregular_target) ... ok
+test_reference_pairing_and_causality (test_experiment.Tests.test_reference_pairing_and_causality) ... ok
+test_shift_decomposition (test_experiment.Tests.test_shift_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.056s
+
+OK

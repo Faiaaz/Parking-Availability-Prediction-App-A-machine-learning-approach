@@ -1,0 +1,43 @@
+{
+  "source": "https://dataverse.harvard.edu/api/access/datafile/3128639",
+  "timezone": "America/Los_Angeles (assumed local)",
+  "audit": {
+    "raw": 5080320,
+    "invalid": 494235,
+    "duplicates": 0,
+    "conflict_rows": 0,
+    "retained": 4586085
+  },
+  "raw_file": "sf_verified.tab",
+  "raw_sha256": "a2c223e42b7fd133c48aa1ebe7ced292b0c71efc3980d707888213b701774460",
+  "normalized_sha256": "824e51672637d84b8006f68ccc672ffe240e4b83167e1ab8d1e64a173458bf46"
+}
+42 0 level
+42 0 anchor
+42 1 level
+42 1 anchor
+42 2 level
+42 2 anchor
+43 0 level
+43 0 anchor
+43 1 level
+43 1 anchor
+43 2 level
+Traceback (most recent call last):
+  File "research/external_validation/run_external.py", line 55, in main
+    validate_predictions(p)
+    ~~~~~~~~~~~~~~~~~~~~^^^
+  File "research/external_validation/run_external.py", line 29, in validate_predictions
+    if ((p.lower>p.upper)|(p.lower<0)|(p.upper>1)|(p.width<0)).any():raise ValueError('Frozen implementation generated invalid interval bounds; stop and version a correction before interpreting external results.')
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Frozen implementation generated invalid interval bounds; stop and version a correction before interpreting external results.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "research/external_validation/run_external.py", line 67, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "research/external_validation/run_external.py", line 61, in main
+    raise ValueError(f'{name}, seed {seed}, fold {fold}: {error}') from error
+ValueError: anchor, seed 43, fold 2: Frozen implementation generated invalid interval bounds; stop and version a correction before interpreting external results.

@@ -1,0 +1,27 @@
+{
+  "source": "https://opendatasoft-s3.s3.amazonaws.com/downloads/archive/7pgd-bdf2.zip",
+  "timezone": "Australia/Melbourne",
+  "mapping_sha256": "fbd756fcbc350ea79e8c14dc75706e20da1c993c9ad39da67d10bf7f6f5c2801",
+  "audit": {
+    "raw_events": 3522881,
+    "invalid_events": 5240,
+    "mapped_sites": 335,
+    "mapped_bays": 4973,
+    "possible_grid_rows": 675360,
+    "retained": 198841,
+    "full_rows": 42672743,
+    "ambiguous_bays": 40,
+    "excluded_identified_blocks": 0
+  },
+  "raw_file": "melbourne_full.zip",
+  "raw_sha256": "f8e6bef57dd6228d426ff368c8f632b0f6a4cdbf9dc698e9a94a74450fa43387",
+  "normalized_sha256": "5d8fbf156cc75369683e79177e48aaababd91b1bc698ff821afcf8db1576c6ee"
+}
+Traceback (most recent call last):
+  File "research/external_validation/run_external.py", line 67, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "research/external_validation/run_external.py", line 50, in main
+    if set(test.site)!=set(sites):raise ValueError('At least one selected site has no eligible final test origin; report insufficiency, do not replace site')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: At least one selected site has no eligible final test origin; report insufficiency, do not replace site
