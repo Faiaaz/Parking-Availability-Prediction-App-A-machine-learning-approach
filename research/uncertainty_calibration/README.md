@@ -2,6 +2,8 @@
 
 This study evaluates parking occupancy prediction intervals when sensor quality changes or the forecast location was absent from training. The committed Phase 1 and 2 results cover a synthetic experiment with 12 held-out sites. [Phase 2 findings](PHASE2_FINDINGS.md) report site-level coverage, width, interval scores and paired bootstrap comparisons.
 
+The [Birmingham study](birmingham/README.md) extends this experiment to observed parking occupancy and compares level and local-state anchored forecasts.
+
 ## Reproduce the analysis
 
 From the repository root:

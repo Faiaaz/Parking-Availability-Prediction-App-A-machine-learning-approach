@@ -1,0 +1,262 @@
+{
+  "data": "data/dataset.csv",
+  "sha256": "f1e28b9c697769a1a05cd20148241b60b1a73fee4907611163efc6fd9d12770a",
+  "audit": {
+    "raw": 35717,
+    "valid": 35332,
+    "exact_duplicates": 216,
+    "conflicting_rows": 0,
+    "clean": 35116,
+    "sites": 30
+  },
+  "alpha": 0.1,
+  "horizons": [
+    30,
+    60,
+    120
+  ],
+  "tolerance": 5,
+  "seeds": [
+    42
+  ],
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "splits": [
+    {
+      "fold": 0,
+      "horizon": 30,
+      "seed": 42,
+      "held": [
+        "BHMBRCBRG02",
+        "BHMBRTARC01",
+        "BHMMBMMBX01",
+        "BHMNCPRAN01",
+        "NIA South",
+        "Others-CCCPS105a",
+        "Others-CCCPS133",
+        "Others-CCCPS135a",
+        "Others-CCCPS202",
+        "Shopping"
+      ],
+      "cuts": [
+        "2016-11-08 13:53:58",
+        "2016-11-19 10:04:14",
+        "2016-11-29 11:55:30"
+      ],
+      "n_train": 77512,
+      "n_dev": 25856,
+      "n_cal": 22776,
+      "n_test": 62728
+    },
+    {
+      "fold": 1,
+      "horizon": 30,
+      "seed": 42,
+      "held": [
+        "BHMBCCMKT01",
+        "BHMBCCTHL01",
+        "BHMBRCBRG03",
+        "BHMEURBRD02",
+        "BHMNCPPLS01",
+        "Broad Street",
+        "Bull Ring",
+        "NIA Car Parks",
+        "NIA North",
+        "Others-CCCPS119a"
+      ],
+      "cuts": [
+        "2016-11-08 13:53:58",
+        "2016-11-19 10:04:14",
+        "2016-11-29 11:55:30"
+      ],
+      "n_train": 77816,
+      "n_dev": 25832,
+      "n_cal": 23184,
+      "n_test": 62728
+    },
+    {
+      "fold": 2,
+      "horizon": 30,
+      "seed": 42,
+      "held": [
+        "BHMBCCPST01",
+        "BHMBCCSNH01",
+        "BHMBRCBRG01",
+        "BHMEURBRD01",
+        "BHMNCPHST01",
+        "BHMNCPLDH01",
+        "BHMNCPNHS01",
+        "BHMNCPNST01",
+        "Others-CCCPS8",
+        "Others-CCCPS98"
+      ],
+      "cuts": [
+        "2016-11-08 13:53:58",
+        "2016-11-19 10:04:14",
+        "2016-11-29 11:55:30"
+      ],
+      "n_train": 74656,
+      "n_dev": 24808,
+      "n_cal": 22040,
+      "n_test": 62728
+    },
+    {
+      "fold": 0,
+      "horizon": 60,
+      "seed": 42,
+      "held": [
+        "BHMBRCBRG02",
+        "BHMBRTARC01",
+        "BHMMBMMBX01",
+        "BHMNCPRAN01",
+        "NIA South",
+        "Others-CCCPS105a",
+        "Others-CCCPS133",
+        "Others-CCCPS135a",
+        "Others-CCCPS202",
+        "Shopping"
+      ],
+      "cuts": [
+        "2016-11-08 15:00:02",
+        "2016-11-20 08:01:19",
+        "2016-11-29 11:55:30"
+      ],
+      "n_train": 59752,
+      "n_dev": 20016,
+      "n_cal": 16192,
+      "n_test": 48160
+    },
+    {
+      "fold": 1,
+      "horizon": 60,
+      "seed": 42,
+      "held": [
+        "BHMBCCMKT01",
+        "BHMBCCTHL01",
+        "BHMBRCBRG03",
+        "BHMEURBRD02",
+        "BHMNCPPLS01",
+        "Broad Street",
+        "Bull Ring",
+        "NIA Car Parks",
+        "NIA North",
+        "Others-CCCPS119a"
+      ],
+      "cuts": [
+        "2016-11-08 15:00:02",
+        "2016-11-20 08:01:19",
+        "2016-11-29 11:55:30"
+      ],
+      "n_train": 59904,
+      "n_dev": 20008,
+      "n_cal": 16624,
+      "n_test": 48160
+    },
+    {
+      "fold": 2,
+      "horizon": 60,
+      "seed": 42,
+      "held": [
+        "BHMBCCPST01",
+        "BHMBCCSNH01",
+        "BHMBRCBRG01",
+        "BHMEURBRD01",
+        "BHMNCPHST01",
+        "BHMNCPLDH01",
+        "BHMNCPNHS01",
+        "BHMNCPNST01",
+        "Others-CCCPS8",
+        "Others-CCCPS98"
+      ],
+      "cuts": [
+        "2016-11-08 15:00:02",
+        "2016-11-20 08:01:19",
+        "2016-11-29 11:55:30"
+      ],
+      "n_train": 57880,
+      "n_dev": 19288,
+      "n_cal": 15824,
+      "n_test": 48160
+    },
+    {
+      "fold": 0,
+      "horizon": 120,
+      "seed": 42,
+      "held": [
+        "BHMBRCBRG02",
+        "BHMBRTARC01",
+        "BHMMBMMBX01",
+        "BHMNCPRAN01",
+        "NIA South",
+        "Others-CCCPS105a",
+        "Others-CCCPS133",
+        "Others-CCCPS135a",
+        "Others-CCCPS202",
+        "Shopping"
+      ],
+      "cuts": [
+        "2016-11-08 08:59:56",
+        "2016-11-19 11:31:15",
+        "2016-11-28 14:02:29"
+      ],
+      "n_train": 51712,
+      "n_dev": 16616,
+      "n_cal": 13784,
+      "n_test": 40704
+    },
+    {
+      "fold": 1,
+      "horizon": 120,
+      "seed": 42,
+      "held": [
+        "BHMBCCMKT01",
+        "BHMBCCTHL01",
+        "BHMBRCBRG03",
+        "BHMEURBRD02",
+        "BHMNCPPLS01",
+        "Broad Street",
+        "Bull Ring",
+        "NIA Car Parks",
+        "NIA North",
+        "Others-CCCPS119a"
+      ],
+      "cuts": [
+        "2016-11-08 08:59:56",
+        "2016-11-19 11:31:15",
+        "2016-11-28 14:02:29"
+      ],
+      "n_train": 51928,
+      "n_dev": 16680,
+      "n_cal": 14208,
+      "n_test": 40704
+    },
+    {
+      "fold": 2,
+      "horizon": 120,
+      "seed": 42,
+      "held": [
+        "BHMBCCPST01",
+        "BHMBCCSNH01",
+        "BHMBRCBRG01",
+        "BHMEURBRD01",
+        "BHMNCPHST01",
+        "BHMNCPLDH01",
+        "BHMNCPNHS01",
+        "BHMNCPNST01",
+        "Others-CCCPS8",
+        "Others-CCCPS98"
+      ],
+      "cuts": [
+        "2016-11-08 08:59:56",
+        "2016-11-19 11:31:15",
+        "2016-11-28 14:02:29"
+      ],
+      "n_train": 50200,
+      "n_dev": 16032,
+      "n_cal": 13320,
+      "n_test": 40704
+    }
+  ]
+}

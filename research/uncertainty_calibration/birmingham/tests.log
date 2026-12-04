@@ -1,0 +1,13 @@
+test_duplicate (test_analyze_sites.SiteAnalysisTests.test_duplicate) ... ok
+test_missing_cell (test_analyze_sites.SiteAnalysisTests.test_missing_cell) ... ok
+test_paired_difference (test_analyze_sites.SiteAnalysisTests.test_paired_difference) ... ok
+test_finite_sample_quantile (test_experiment.Tests.test_finite_sample_quantile) ... ok
+test_invalid_duplicate (test_experiment.Tests.test_invalid_duplicate) ... ok
+test_irregular_target (test_experiment.Tests.test_irregular_target) ... ok
+test_reference_pairing_and_causality (test_experiment.Tests.test_reference_pairing_and_causality) ... ok
+test_shift_decomposition (test_experiment.Tests.test_shift_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.053s
+
+OK
